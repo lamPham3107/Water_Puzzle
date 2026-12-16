@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5a869d609a7335468ae41501baf3098, type: 3}
+  m_Name: DefaultBoxColorPalette
+  m_EditorClassIdentifier: Assembly-CSharp::WaterPuzzle.Box.BoxColorPalette
+  entries:
+  - colorType: 0
+    frameColor: {r: 0.18, g: 0.36, b: 0.62, a: 1}
+    waterColor: {r: 0.24, g: 0.64, b: 0.98, a: 1}
+  - colorType: 1
+    frameColor: {r: 0.62, g: 0.2, b: 0.22, a: 1}
+    waterColor: {r: 0.95, g: 0.33, b: 0.36, a: 1}
+  - colorType: 2
+    frameColor: {r: 0.18, g: 0.52, b: 0.32, a: 1}
+    waterColor: {r: 0.28, g: 0.84, b: 0.52, a: 1}
+  - colorType: 3
+    frameColor: {r: 0.64, g: 0.5, b: 0.14, a: 1}
+    waterColor: {r: 0.98, g: 0.82, b: 0.24, a: 1}
+  - colorType: 4
+    frameColor: {r: 0.42, g: 0.22, b: 0.58, a: 1}
+    waterColor: {r: 0.68, g: 0.42, b: 0.96, a: 1}
+  - colorType: 5
+    frameColor: {r: 0.64, g: 0.34, b: 0.14, a: 1}
+    waterColor: {r: 0.98, g: 0.56, b: 0.22, a: 1}
+  - colorType: 6
+    frameColor: {r: 0.14, g: 0.5, b: 0.56, a: 1}
+    waterColor: {r: 0.22, g: 0.86, b: 0.92, a: 1}
+  - colorType: 7
+    frameColor: {r: 0.6, g: 0.24, b: 0.44, a: 1}
+    waterColor: {r: 0.96, g: 0.44, b: 0.72, a: 1}

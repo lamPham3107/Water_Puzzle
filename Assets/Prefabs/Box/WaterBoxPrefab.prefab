@@ -1,0 +1,91 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &7479101240482499073
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7691711669475278822}
+  - component: {fileID: 8281970378997862640}
+  - component: {fileID: 704487465928309391}
+  - component: {fileID: 3096251967313994621}
+  m_Layer: 5
+  m_Name: WaterBoxPrefab
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &7691711669475278822
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7479101240482499073}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 100, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &8281970378997862640
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7479101240482499073}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4324b8e621be464ebb0c203cea6bd7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WaterPuzzle.Shape.BoxController
+--- !u!114 &704487465928309391
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7479101240482499073}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e626b3051bb01994caa86fbbee65a630, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WaterPuzzle.Box.WaterBox
+  shapeData: {fileID: 11400000, guid: 50a6c5a1e90d3e24a99f2947a8395347, type: 2}
+  initialRotation: 0
+  colorType: 0
+  colorPalette: {fileID: 11400000, guid: 986665780b8521a4f9caad64ef732e41, type: 2}
+  cellVisualPrefab: {fileID: 764076019590427866, guid: bb040286a9d0fbe409df5bd245acad15, type: 3}
+  waterFillSprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
+  cellSize: {x: 120, y: 120}
+  cellSpacing: {x: 8, y: 8}
+  initializeOnStart: 1
+  autoDestroyWhenReady: 0
+  capacity: 4
+  initialWater: 4
+  startPlacedOnBoard: 1
+  initialBoardPosition: {x: 0, y: 0}
+--- !u!114 &3096251967313994621
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7479101240482499073}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6819667fe7bef384c8f8a34456e37cef, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WaterPuzzle.Box.BoxDragHandler
+  movementManager: {fileID: 0}

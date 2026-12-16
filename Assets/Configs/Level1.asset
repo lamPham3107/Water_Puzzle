@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a0a6469c37a7375418153738850f858a, type: 3}
+  m_Name: Level1
+  m_EditorClassIdentifier: WaterPuzzle::WaterPuzzle.Box.LevelConfig
+  levelIndex: 1
+  boardColumns: 5
+  boardRows: 5
+  boxes:
+  - boxType: 0
+    colorType: 0
+    originGridPos: {x: 0, y: 0}
+    rotation: 0
+    capacity: 0
+    initialWater: 0
+    shapeData: {fileID: 0}
+    fallbackBoxSize: {x: 0, y: 0}

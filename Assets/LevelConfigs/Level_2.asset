@@ -1,0 +1,73 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a0a6469c37a7375418153738850f858a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: WaterPuzzle::WaterPuzzle.Box.LevelConfig
+  levelIndex: 2
+  boardColumns: 4
+  boardRows: 5
+  verificationStatus: 0
+  boxes:
+  - boxType: 1
+    colorType: 0
+    originGridPos: {x: 0, y: 3}
+    rotation: 0
+    capacity: 4
+    initialWater: 0
+    shapeData: {fileID: 0}
+    fallbackBoxSize: {x: 2, y: 2}
+    moveAxis: 0
+  - boxType: 1
+    colorType: 4
+    originGridPos: {x: 2, y: 3}
+    rotation: 0
+    capacity: 4
+    initialWater: 0
+    shapeData: {fileID: 0}
+    fallbackBoxSize: {x: 2, y: 2}
+    moveAxis: 0
+  - boxType: 0
+    colorType: 0
+    originGridPos: {x: 0, y: 0}
+    rotation: 0
+    capacity: 2
+    initialWater: 2
+    shapeData: {fileID: 0}
+    fallbackBoxSize: {x: 1, y: 2}
+    moveAxis: 0
+  - boxType: 0
+    colorType: 4
+    originGridPos: {x: 1, y: 0}
+    rotation: 0
+    capacity: 2
+    initialWater: 2
+    shapeData: {fileID: 0}
+    fallbackBoxSize: {x: 1, y: 2}
+    moveAxis: 0
+  - boxType: 0
+    colorType: 0
+    originGridPos: {x: 2, y: 0}
+    rotation: 0
+    capacity: 2
+    initialWater: 2
+    shapeData: {fileID: 0}
+    fallbackBoxSize: {x: 1, y: 2}
+    moveAxis: 0
+  - boxType: 0
+    colorType: 4
+    originGridPos: {x: 3, y: 0}
+    rotation: 0
+    capacity: 2
+    initialWater: 2
+    shapeData: {fileID: 0}
+    fallbackBoxSize: {x: 1, y: 2}
+    moveAxis: 0
